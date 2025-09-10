@@ -1,0 +1,42 @@
+def menu_diretor():
+    print("\n" + "=" * 40)
+    print("          MENU DIRETOR")
+    print("=" * 40)
+    print("[1] Gerenciar Administradores")
+    print("[2] Listar Todos os Usuarios")
+    print("[3] Cadastrar Novo Usuario")
+    print("[4] Remover Usuario")
+    print("-" * 40)
+    print("[0] Sair")
+    print("=" * 40)
+
+def menu_administrador():
+    print("\n" + "=" * 40)
+    print("       MENU ADMINISTRADOR")
+    print("=" * 40)
+    print("[1] Cadastrar Professor/Aluno")
+    print("[2] Listar Professores/Alunos")
+    print("-" * 40)
+    print("[0] Sair")
+    print("=" * 40)
+
+def menu_professor():
+    print("\n" + "=" * 40)
+    print("         MENU PROFESSOR")
+    print("=" * 40)
+    print("[1] Pesquisar Produtos")
+    print("[2] Cadastrar Alunos")
+    print("[3] Listar Alunos")
+    print("-" * 40)
+    print("[0] Sair")
+    print("=" * 40)
+
+def menu_aluno():
+    print("\n" + "=" * 40)
+    print("          MENU ALUNO")
+    print("=" * 40)
+    print("[1] Pesquisar Produtos")
+    print("[2] Ver Meus Dados")
+    print("-" * 40)
+    print("[0] Sair")
+    print("=" * 40)

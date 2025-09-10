@@ -1,0 +1,12 @@
+# formato: nome|senha|nivel
+# usuarios do sistema
+
+diretor|123|diretor
+admin|123|administrador
+professor|123|professor
+aluno|123|aluno
+Jonas|123|aluno
+Goku|123|aluno
+Valentina|321|aluno
+chichi|123|professor
+kulilin|123|aluno
